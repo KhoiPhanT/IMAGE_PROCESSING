@@ -1,0 +1,9 @@
+/.venv/
+/.vendor/
+/data/
+/runs/
+/weights/
+/huong_dan_noi_bo/
+__pycache__/
+.DS_Store
+*.pyc
